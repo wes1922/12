@@ -11,86 +11,301 @@
 # theme: "@ktym4a/slidev-theme-ktym4a" → 日系簡約風
 # theme: field-manual          → 手冊說明風
 # theme: touying               → 進階動畫風
-theme: default
-title: 專題簡報標題
+---
+theme: touying
+background: https://images.unsplash.com/photo-1516321318423-f06f85e504b3
+title: Slidev 漸進功能教學
 info: |
-  ## 專題名稱
-  作者：姓名
-background: https://cover.sli.dev
+  Slidev Progressive Features Demo
 class: text-center
+drawings:
+  persist: false
 transition: slide-left
+mdc: true
 ---
-
-# 專題名稱
-
-**作者姓名** · 指導教授：教授姓名
-
-<div class="abs-br m-6 text-sm opacity-50">
-  學校名稱 · 系所名稱 · 年份
-</div>
-
----
-
-# 目錄
-
-<Toc minDepth="1" maxDepth="1" />
-
----
-
-# 研究動機與目的
-
-- 說明為什麼要做這個專題
-- 目前有什麼問題或需求
-- 本研究想解決什麼
-
----
-
-# 文獻回顧
-
-- 相關研究一：說明內容
-- 相關研究二：說明內容
-- 本研究與前人研究的差異
-
----
-
-# 研究方法
-
-```
-描述你的方法、系統架構或實驗設計
-可以用流程圖、表格或列點方式呈現
-```
-
----
-layout: image-right
-image: https://cover.sli.dev
----
-
-# 實驗結果
-
-- 結果一：說明
-- 結果二：說明
-- 數據比較（可附圖表）
-
----
-
-# 結論與未來展望
-
-**結論**
-- 本研究完成了 ...
-- 主要貢獻在於 ...
-
-**未來展望**
-- 可以繼續改進的方向 ...
-
+# Slidev 漸進功能教學
+## Progressive Reveal Features
+Markdown-based Presentation Framework
 ---
 layout: center
-class: text-center
+transition: fade-out
 ---
+# 什麼是漸進功能？
+<v-click>
+讓內容：
+- 一步一步出現
+- 控制觀眾注意力
+- 避免資訊爆炸
+</v-click>
+<v-click>
+這是 Slidev 最強大的功能之一。
+</v-click>
+---
+# 基本 v-click
+```html
+<v-click>
+這段會第二步才出現
+</v-click>
+<v-click>
 
-# 感謝聆聽
+這段文字就是第二步才出現。
 
-有任何問題歡迎提問
+</v-click>
 
-<div class="mt-8 text-sm opacity-60">
-  作者姓名 · email@example.com
+⸻
+
+多段漸進顯示
+
+<v-click>
+
+第一步
+
+</v-click>
+<v-click>
+
+第二步
+
+</v-click>
+<v-click>
+
+第三步
+
+</v-click>
+<v-click>
+
+第四步
+
+</v-click>
+
+⸻
+
+清單漸進顯示
+
+<v-clicks>
+
+* UAV
+* UAS
+* UAV Swarm
+* FANET
+* Attack Surface
+
+</v-clicks>
+
+⸻
+
+程式碼逐步講解
+
+# 建立一個變數
+x = 10
+# 建立另一個變數
+y = 20
+# 輸出結果
+print(x + y)
+<v-click>
+
+這裡使用 Python 基本變數。
+
+</v-click>
+<v-click>
+
+最後輸出結果為 30。
+
+</v-click>
+
+⸻
+
+圖片漸進顯示
+
+<div class="grid grid-cols-2 gap-4">
+<div>
+<v-click>
+</v-click>
 </div>
+<div>
+<v-click>
+
+UAV Attack Surface
+
+* GPS Spoofing
+* Signal Jamming
+* Routing Attack
+
+</v-click>
+</div>
+</div>
+
+⸻
+
+搭配動畫
+
+<v-click>
+<div class="animate-pulse text-4xl text-red-500">
+
+警告！
+
+</div>
+</v-click>
+<v-click>
+<div class="animate-bounce text-2xl">
+
+這是動畫效果
+
+</div>
+</v-click>
+
+⸻
+
+漸進表格展示
+
+技術	難度	用途
+Markdown	低	簡報
+LaTeX	中	數學
+Slidev	中	技術簡報
+
+<v-click>
+
+重點
+
+Slidev 很適合技術教學。
+
+</v-click>
+
+⸻
+
+數學公式展示
+
+Pythagorean Theorem
+
+<v-click>
+
+這是最經典的數學公式之一。
+
+</v-click>
+
+⸻
+
+架構圖逐步說明
+
+graph TD
+    A[PDF] --> B[Mathpix OCR]
+    B --> C[Markdown]
+    C --> D[Codex]
+    D --> E[Obsidian Wiki]
+<v-click>
+
+這是 AI-native research workflow。
+
+</v-click>
+
+⸻
+
+雙欄漸進教學
+
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+左邊
+
+<v-clicks>
+
+* Markdown
+* YAML
+* Components
+
+</v-clicks>
+</div>
+<div>
+
+右邊
+
+<v-clicks>
+
+* Animation
+* LaTeX
+* Mermaid
+
+</v-clicks>
+</div>
+</div>
+
+⸻
+
+聚焦效果
+
+<v-click>
+
+第一個重點
+
+</v-click>
+<v-click>
+
+第二個重點
+
+</v-click>
+<v-click>
+
+第三個重點
+
+</v-click>
+
+⸻
+
+技術研究簡報應用
+
+<v-clicks>
+
+* Paper Reading
+* Attack Taxonomy
+* AI Workflow
+* Research Mapping
+* Knowledge Graph
+
+</v-clicks>
+
+⸻
+
+常見問題
+
+<v-click>
+
+為什麼不用 PowerPoint？
+
+因為：
+
+* Git 管理
+* Markdown 編寫
+* AI 易生成
+* 工程化 workflow
+
+</v-click>
+
+⸻
+
+Slidev + AI Workflow
+
+Markdown
+→ Slidev
+→ GitHub
+→ Vercel
+→ 網頁簡報
+<v-click>
+
+這就是現代 AI-native presentation workflow。
+
+</v-click>
+
+⸻
+
+layout: center
+class: text-center
+
+Thanks
+
+Slidev Progressive Demo
+
+<v-click>
+
+Made with Markdown + AI
+
+</v-click>
+```
